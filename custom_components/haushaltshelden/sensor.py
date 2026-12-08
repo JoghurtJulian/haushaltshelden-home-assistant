@@ -19,6 +19,7 @@ class HouseholdTasksSensor(CoordinatorEntity, SensorEntity):
     _attr_name = "Haushaltshelden fällige Aufgaben"
     _attr_unique_id = "haushaltshelden_linked_due_tasks"
     _attr_icon = "mdi:clipboard-check-outline"
+    _unrecorded_attributes = frozenset({"tasks"})
 
     @property
     def native_value(self):
@@ -40,6 +41,7 @@ class HouseholdPantrySensor(CoordinatorEntity, SensorEntity):
     _attr_name = "Haushaltshelden Vorräte"
     _attr_unique_id = "haushaltshelden_pantry"
     _attr_icon = "mdi:package-variant-closed"
+    _unrecorded_attributes = frozenset({"items"})
 
     @property
     def available(self):
