@@ -31,7 +31,8 @@ class HouseholdTasksSensor(CoordinatorEntity, SensorEntity):
     def extra_state_attributes(self):
         data = self.coordinator.data
         if self.coordinator.extended:
-            return {"enabled": data["modules"]["tasks"], "today": data["today"], "tasks": data["tasks"]}
+            return {"enabled": data["modules"]["tasks"] or data["modules"]["life"],
+                    "today": data["today"], "tasks": data["tasks"]}
         return {key: data[key] for key in ("enabled", "open", "tasks")}
 
 

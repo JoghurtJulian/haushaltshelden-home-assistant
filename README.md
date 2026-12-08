@@ -12,7 +12,7 @@ Bei einer älteren Kopplung öffne das Menü der Integration und wähle **Neu ko
 
 ## Funktionen
 
-- **Heutige Aufgaben:** Sensor mit gemeinsamen, eigenen und von Haushaltsmitgliedern freigegebenen Aufgaben, Zuständigkeit und Erledigungsstatus.
+- **Heutige Aufgaben:** Sensor mit gemeinsamen, eigenen und von Haushaltsmitgliedern freigegebenen Aufgaben, fälligen Routinen und Daily Missions, Zuständigkeit und Erledigungsstatus.
 - **Einkaufsliste:** native To-do-Liste. Du kannst Einträge anlegen, bearbeiten, abhaken und entfernen.
 - **Vorräte:** Sensor mit Status und Mengen. Nutze unter **Entwicklerwerkzeuge → Aktionen** die Aktion **Vorrat ändern**, um Bestände zu pflegen. Gib den vorhandenen Produktnamen oder die ID aus dem Vorratssensor an. Verknüpfte Einkäufe aktualisieren den Bestand.
 - **Kalender:** gemeinsame Einzeltermine lesen, anlegen, ändern und löschen.
