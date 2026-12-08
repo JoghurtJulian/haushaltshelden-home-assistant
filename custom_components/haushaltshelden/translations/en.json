@@ -1,0 +1,11 @@
+{
+  "config": {
+    "progress": {
+      "pair": "[Open Haushaltshelden and approve access]({url}). Home Assistant will connect automatically after your approval."
+    },
+    "abort": {
+      "already_configured": "Haushaltshelden is already connected.",
+      "pairing_failed": "Approval was not received. Start setup again to get a new link."
+    }
+  }
+}

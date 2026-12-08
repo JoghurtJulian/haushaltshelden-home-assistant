@@ -1,0 +1,83 @@
+change_pantry:
+  name: Vorrat ändern
+  description: Legt einen Vorrat an, ändert ihn oder entfernt ihn.
+  fields:
+    operation:
+      name: Aktion
+      default: update
+      selector:
+        select:
+          options:
+            - label: Ändern
+              value: update
+            - label: Anlegen
+              value: create
+            - label: Entfernen
+              value: delete
+    id:
+      name: Produkt-ID
+      description: Alternativ zum vorhandenen Produktnamen. IDs stehen im Vorratssensor.
+      selector:
+        text:
+    product:
+      name: Vorhandenes Produkt
+      description: Genauer Name eines vorhandenen Vorrats.
+      selector:
+        text:
+    name:
+      name: Neuer Name
+      selector:
+        text:
+    status:
+      name: Vorratsstatus
+      selector:
+        select:
+          options:
+            - label: Vorhanden
+              value: full
+            - label: Wenig
+              value: low
+            - label: Leer
+              value: empty
+    quantity:
+      name: Menge
+      selector:
+        number:
+          min: 0
+          max: 1000000
+          step: 0.001
+          mode: box
+    unit:
+      name: Einheit
+      selector:
+        text:
+    mode:
+      name: Erfassungsart
+      selector:
+        select:
+          options:
+            - label: Status
+              value: status
+            - label: Menge
+              value: quantity
+    minimum:
+      name: Mindestbestand
+      selector:
+        number:
+          min: 0
+          max: 1000000
+          step: 0.001
+          mode: box
+    target:
+      name: Zielbestand
+      selector:
+        number:
+          min: 0
+          max: 1000000
+          step: 0.001
+          mode: box
+    category:
+      name: Kategorie
+      selector:
+        text:
+

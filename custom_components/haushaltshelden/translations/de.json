@@ -1,0 +1,11 @@
+{
+  "config": {
+    "progress": {
+      "pair": "[Haushaltshelden öffnen und Zugriff bestätigen]({url}). Home Assistant wartet auf deine Freigabe und verbindet sich danach automatisch."
+    },
+    "abort": {
+      "already_configured": "Haushaltshelden ist bereits verbunden.",
+      "pairing_failed": "Keine Freigabe erhalten. Öffne die Integration erneut, um einen neuen Link zu erhalten."
+    }
+  }
+}
